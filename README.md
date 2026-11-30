@@ -42,6 +42,11 @@
   <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/laser-line-decoration.svg" alt="Original decorative drawing — not a real cutting program, and not a photo of parts or equipment." width="70%">
+</p>
+<p align="center"><sub><em>Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</em></sub></p>
+
 <a id="about-me"></a>
 ## About me
 
@@ -91,11 +96,17 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 
 <table>
   <tr>
-    <td colspan="4" width="100%" valign="top" align="center">
+    <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="22%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="90%">
       </a>
-      <br><sub><em>Slotted Panel in 11 Gauge HRPO</em></sub>
+      <br><sub><em>The HRPO part still in the sheet on the laser, before the slot knockouts are removed</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="70%">
+      </a>
+      <br><sub><em>Finished laser-cut 11 gauge HRPO slotted panel</em></sub>
     </td>
   </tr>
   <tr>
@@ -292,6 +303,38 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/nozzle-change-tools.jpg" alt="Nozzle change tools for the Amada lasers." width="37%">
       </a>
       <br><sub><em>Nozzle change tools for the Amada lasers.</em></sub>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/">How a Laser Job Runs</a></p>
+<table>
+  <tr>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="91%">
+      </a>
+      <br><sub><em>The nest. A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="85%">
+      </a>
+      <br><sub><em>The cut. Amada LASMAC cutting head on the FO 4020NT, at work.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/skeleton-12ga-hrpo.jpg" alt="Leftover 12 gauge HRPO sheet skeleton on the laser bed slats after a nested cutting run, with rows of cut-out strips and holes" width="90%">
+      </a>
+      <br><sub><em>The skeleton. 12 gauge HRPO (hot-rolled, pickled and oiled) skeleton after a nested run on the laser.</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="90%">
+      </a>
+      <br><sub><em>finished parts. Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></sub>
     </td>
   </tr>
 </table>
