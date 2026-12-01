@@ -1,39 +1,27 @@
 <a id="top"></a>
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-blueprint.svg" alt="Jason Vines, CNC Laser Programmer &amp; Operator. Decorative shop-blueprint artwork — original decoration only, not a production part, not a photo of parts I made, and not a photo from Amada." width="100%">
-</p>
-
-<p align="center">
-  <img alt="CNC Laser Programmer &amp; Operator" title="CNC Laser Programmer &amp; Operator" src="https://img.shields.io/badge/CNC_Laser-Programmer_%26_Operator-ff8a00?style=for-the-badge&labelColor=1c1f24">
-</p>
-<p align="center"><strong>at <a href="https://www.metalworkingsolutions.com/">Metalworking Solutions</a></strong></p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=600&size=22&duration=3500&pause=1200&color=FFB000&center=true&vCenter=true&width=700&height=40&lines=Stainless+%C2%B7+Aluminum+%C2%B7+HRPO+%C2%B7+Galvanized;Amada+3015+%C2%B7+FO+4020NT+%C2%B7+F1;Fairview%2C+Georgia" alt="CNC Laser Programmer &amp; Operator at Metalworking Solutions">
-</p>
-
-<p align="center">
-  <img alt="CNC Laser Programming" title="CNC laser programming" src="https://img.shields.io/badge/CNC-Laser_Programming-ff8a00?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Materials" title="Stainless steel, aluminum, HRPO, and galvanized steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Thickness" title="Usually 22 gauge sheet up to 10 gauge" src="https://img.shields.io/badge/Thickness-10%E2%80%9322_gauge-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Plate" title="Plate from 1/8 inch to 1 1/4 inch" src="https://img.shields.io/badge/Plate-1%2F8_in_%E2%80%93_1_1%2F4_in-c5d0d8?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-dark-animated.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-light-animated.svg">
+    <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-light-animated.svg" alt="Jason Vines, CNC Laser Programmer &amp; Operator at Metalworking Solutions, Fairview, Georgia. Original decorative steel-plate artwork — not a photo of parts or equipment." width="100%">
+  </picture>
 </p>
 
 <p align="center">
   <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/"><img alt="Visit my portfolio website" title="Visit my portfolio website" src="https://img.shields.io/badge/Visit_my_portfolio_website-E60012?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resume/Jason_Vines_Resume.pdf"><img alt="Download Resume" title="Download Resume" src="https://img.shields.io/badge/Download_Resume-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
-</p>
-<p align="center">
+  <a href="https://www.linkedin.com/in/jason-vines-cnc/"><img alt="LinkedIn" title="Jason Vines on LinkedIn" src="https://img.shields.io/badge/LinkedIn-jason--vines--cnc-8a9ba8?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="mailto:masstat.jv@gmail.com"><img alt="Email masstat.jv@gmail.com" title="Email masstat.jv@gmail.com" src="https://img.shields.io/badge/Email-masstat.jv%40gmail.com-8a9ba8?style=for-the-badge&labelColor=1c1f24"></a>
 </p>
 
-<p align="center">📍 Fairview, Georgia</p>
+<p align="center">
+  <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Materials" title="Stainless steel, aluminum, HRPO, and galvanized steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+</p>
 
 <p align="center">
   <a href="#about-me">About me</a> &nbsp;·&nbsp;
-  <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/">Website</a> &nbsp;·&nbsp;
   <a href="#portfolio">Portfolio</a> &nbsp;·&nbsp;
   <a href="#contact">Contact</a>
 </p>
@@ -41,11 +29,6 @@
 <p align="center">
   <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/divider-kerf-animated.svg" alt="" width="100%">
 </p>
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/laser-line-decoration.svg" alt="Original decorative drawing — not a real cutting program, and not a photo of parts or equipment." width="70%">
-</p>
-<p align="center"><sub><em>Original decorative drawing — not a real cutting program, and not a photo of parts or equipment.</em></sub></p>
 
 <a id="about-me"></a>
 ## About me
