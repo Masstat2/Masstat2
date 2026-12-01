@@ -3,7 +3,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-dark-animated.svg">
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-light-animated.svg">
-    <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-light-animated.svg" alt="Jason Vines, CNC Laser Programmer &amp; Operator at Metalworking Solutions, Fairview, Georgia. Original decorative steel-plate artwork — not a photo of parts or equipment." width="100%">
+    <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/banner-steel-light-animated.svg" alt="Jason Vines, CNC Laser Programmer &amp; Operator in Fairview, Georgia, at Metalworking Solutions. Original decorative steel-plate artwork — not a photo of parts or equipment." width="100%">
   </picture>
 </p>
 
