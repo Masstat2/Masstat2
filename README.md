@@ -339,6 +339,13 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   </tr>
 </table>
 
+<p align="center">
+  <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/" title="Watch the Amada LCG 3015 AJ 6kW cutting video on my site">
+    <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-3015-6k-cutting-poster.jpg" alt="Amada LCG 3015 AJ 6kW" width="28%">
+  </a>
+  <br><sub><em>Amada LCG 3015 AJ 6kW</em></sub>
+</p>
+
 <p align="center">▶️ <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase">See the Amada 3015 6kW laser cutting clip and more photos in the Project Showcase</a></p>
 
 - 📘 [Laser Cutting Quick Reference](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/tips/README.md) — a gauge-to-thickness chart and general programming and nesting tips
