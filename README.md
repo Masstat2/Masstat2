@@ -360,6 +360,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 ## Contact
 
 - **Email:** [masstat.jv@gmail.com](mailto:masstat.jv@gmail.com)
+- **LinkedIn:** [linkedin.com/in/jason-vines-cnc](https://www.linkedin.com/in/jason-vines-cnc/)
 - **Location:** Fairview, Georgia
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
