@@ -336,6 +336,14 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 - 📄 [Resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/resume/Jason_Vines_Resume.pdf) — a public copy of my resume
 
 <p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Masstat2/Masstat2/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Masstat2/Masstat2/output/snake.svg">
+    <img src="https://raw.githubusercontent.com/Masstat2/Masstat2/output/snake.svg" alt="My GitHub contribution graph with an orange snake eating the squares" width="100%">
+  </picture>
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/divider-kerf.svg" alt="" width="100%">
 </p>
 

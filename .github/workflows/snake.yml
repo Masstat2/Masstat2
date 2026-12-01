@@ -1,0 +1,45 @@
+name: Update contribution snake
+
+on:
+  # Run by itself once a day
+  schedule:
+    - cron: "17 4 * * *"
+  # Lets Jason run it by hand: Actions tab > "Update contribution snake" > Run workflow
+  workflow_dispatch:
+  # Also run once when this file or the README is merged into main, so the picture appears right away
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/snake.yml"
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      # Draws a snake that eats the green squares of the contribution graph.
+      # Platane/snk, https://github.com/Platane/snk
+      - name: Draw the snake (light and dark)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake.svg?color_snake=#ff8a00
+            dist/snake-dark.svg?palette=github-dark&color_snake=#ff8a00
+
+      # Saves the two pictures on a branch named "output".
+      # They show up at https://raw.githubusercontent.com/Masstat2/Masstat2/output/snake.svg
+      - name: Save the pictures on the output branch
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd dist
+          git init -q -b output
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Update contribution snake"
+          git push -q --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" output
