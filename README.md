@@ -384,6 +384,8 @@ flowchart LR
 
 - 📘 [Laser Cutting Quick Reference](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/tips/README.md) — a gauge-to-thickness chart and general programming and nesting tips
 - 📋 [G-Code & M-Code Quick Reference](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
+- 🧱 [Materials I Cut](https://masstat2.github.io/cnc-laser-programmer-portfolio/materials/) — the metals and thicknesses shown on this site, with links to the photos
+- 📖 [Shop Words Explained](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/SHOP_WORDS.html) — simple definitions of shop terms used on this site
 - 📄 [Resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/resume/Jason_Vines_Resume.pdf) — a public copy of my resume
 
 <p align="center">
