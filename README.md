@@ -80,6 +80,42 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 <table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="72%">
+      </a>
+      <br><sub><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-part-in-sheet-14ga-dec2.jpg" alt="The same 14 gauge galvanized part still in the sheet, on the laser shuttle table." width="100%">
+      </a>
+      <br><sub><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-knockouts-14ga-dec2.jpg" alt="Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request." width="100%">
+      </a>
+      <br><sub><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="100%">
+      </a>
+      <br><sub><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-etch-closeup-14ga-dec2.jpg" alt="Close-up of the small laser-etched marking on the 14 gauge galvanized plate." width="30%">
+      </a>
+      <br><sub><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="90%">
       </a>
