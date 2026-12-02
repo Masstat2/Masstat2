@@ -56,6 +56,13 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/#how-a-laser-cutter-works"><img alt="How a laser cutter works" title="How a laser cutter works, on my website" src="https://img.shields.io/badge/How_a_laser_cutter_works-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
 </p>
 
+**🔄 How a laser job runs**
+
+```mermaid
+flowchart LR
+    A["Drawing"] --> B["Nest"] --> C["Cut"] --> D["Check"] --> E["Ship"]
+```
+
 <table>
   <tr>
     <td width="50%" valign="top" align="center">
@@ -114,6 +121,12 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
       <br><sub><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></sub>
     </td>
   </tr>
+</table>
+
+<details>
+<summary><b>See more of my work</b></summary>
+
+<table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
@@ -325,6 +338,8 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
     </td>
   </tr>
 </table>
+
+</details>
 
 <p align="center"><a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/">How a Laser Job Runs</a></p>
 <table>
