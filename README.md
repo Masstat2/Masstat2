@@ -88,6 +88,34 @@ flowchart LR
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="80%">
+      </a>
+      <br><sub><em>1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box.</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="80%">
+      </a>
+      <br><sub><em>Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="80%">
+      </a>
+      <br><sub><em>A 1/8 inch 304 stainless steel washer on a roller table.</em></sub>
+    </td>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="80%">
+      </a>
+      <br><sub><em>A sheet of 1/8 inch 304 stainless steel washers, still in the sheet.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" width="50%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="72%">
       </a>
       <br><sub><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></sub>
@@ -99,6 +127,12 @@ flowchart LR
       <br><sub><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></sub>
     </td>
   </tr>
+</table>
+
+<details>
+<summary><b>See more of my work</b></summary>
+
+<table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
@@ -121,12 +155,6 @@ flowchart LR
       <br><sub><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></sub>
     </td>
   </tr>
-</table>
-
-<details>
-<summary><b>See more of my work</b></summary>
-
-<table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
