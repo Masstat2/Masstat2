@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 280" width="1600" height="280" role="img" aria-label="How a laser job runs: Drawing, then Nest, then Cut, then Check, then Ship"><rect x="2" y="2" width="1596" height="276" rx="24" fill="#12151a" stroke="#2a2f37" stroke-width="4"/>
+<rect x="37" y="65" width="270" height="150" rx="20" fill="#1c1f24" stroke="#ff8a00" stroke-width="6"/><text x="172.0" y="140.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="52" fill="#e8edf2" text-anchor="middle" dominant-baseline="central">Drawing</text>
+<path d="M313 140H333" stroke="#ff8a00" stroke-width="8"/><path d="M345 140L327 124V156Z" fill="#ff8a00"/>
+<rect x="351" y="65" width="270" height="150" rx="20" fill="#1c1f24" stroke="#ff8a00" stroke-width="6"/><text x="486.0" y="140.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="52" fill="#e8edf2" text-anchor="middle" dominant-baseline="central">Nest</text>
+<path d="M627 140H647" stroke="#ff8a00" stroke-width="8"/><path d="M659 140L641 124V156Z" fill="#ff8a00"/>
+<rect x="665" y="65" width="270" height="150" rx="20" fill="#1c1f24" stroke="#ff8a00" stroke-width="6"/><text x="800.0" y="140.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="52" fill="#e8edf2" text-anchor="middle" dominant-baseline="central">Cut</text>
+<path d="M941 140H961" stroke="#ff8a00" stroke-width="8"/><path d="M973 140L955 124V156Z" fill="#ff8a00"/>
+<rect x="979" y="65" width="270" height="150" rx="20" fill="#1c1f24" stroke="#ff8a00" stroke-width="6"/><text x="1114.0" y="140.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="52" fill="#e8edf2" text-anchor="middle" dominant-baseline="central">Check</text>
+<path d="M1255 140H1275" stroke="#ff8a00" stroke-width="8"/><path d="M1287 140L1269 124V156Z" fill="#ff8a00"/>
+<rect x="1293" y="65" width="270" height="150" rx="20" fill="#1c1f24" stroke="#ff8a00" stroke-width="6"/><text x="1428.0" y="140.0" font-family="DejaVu Sans,Arial,sans-serif" font-weight="700" font-size="52" fill="#e8edf2" text-anchor="middle" dominant-baseline="central">Ship</text>
+</svg>
