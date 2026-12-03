@@ -58,10 +58,9 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 
 **🔄 How a laser job runs**
 
-```mermaid
-flowchart LR
-    A["Drawing"] --> B["Nest"] --> C["Cut"] --> D["Check"] --> E["Ship"]
-```
+<p align="center">
+  <img src="assets/laser-job-flow.png" alt="How a laser job runs: Drawing, then Nest, then Cut, then Check, then Ship" width="100%">
+</p>
 
 <table>
   <tr>
@@ -83,6 +82,52 @@ flowchart LR
 </table>
 
 **🆕 Newest work**
+
+<table>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="70%">
+      </a>
+      <br><sub><em>A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/hrpo-bar-three-quarter-inch-edge-dec2.jpg" alt="Side view of the same 3/4 inch HRPO part, showing the laser-cut edge." width="70%">
+      </a>
+      <br><sub><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop." width="100%">
+      </a>
+      <br><sub><em>Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-lcg-3015aj-6kw-cutting-area-dec2.jpg" alt="Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet." width="100%">
+      </a>
+      <br><sub><em>Inside the cutting area of the Amada LCG 3015 AJ 6kW, with the cutting head and a sheet on the pallet.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="45%">
+      </a>
+      <br><sub><em>The Metalworking Solutions sign on the front of the shop where I work.</em></sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>See more of my work</b></summary>
 
 <table>
   <tr>
@@ -127,12 +172,6 @@ flowchart LR
       <br><sub><em>The same 14 gauge galvanized part still in the sheet, on the laser shuttle table.</em></sub>
     </td>
   </tr>
-</table>
-
-<details>
-<summary><b>See more of my work</b></summary>
-
-<table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
