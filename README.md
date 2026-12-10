@@ -35,7 +35,7 @@
 
 I do CNC laser programming at [Metalworking Solutions](https://www.metalworkingsolutions.com/) in the Chattanooga, Tennessee area, and I run the lasers too — including machines with full automation.
 
-I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled) steel, and **galvanized** steel, usually from **22 gauge sheet up to 10 gauge**, and plate from **1/8 inch to 1 1/4 inch**. The Amada lasers I run include **3015** and **4020** beds, **4kW**, **6kW** and **15kW**, and **F1**.
+I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled) steel, **galvanized** steel, and **cold rolled** steel, usually from **22 gauge sheet up to 10 gauge**, and plate from **1/8 inch to 1 1/4 inch**. The Amada lasers I run include **3015** and **4020** beds, **4kW**, **6kW** and **15kW**, and **F1**.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/divider-kerf.svg" alt="" width="100%">
@@ -517,6 +517,8 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 - 🧱 [Materials I Cut](https://masstat2.github.io/cnc-laser-programmer-portfolio/materials/) — the metals and thicknesses shown on this site, with links to the photos
 - 📖 [Shop Words Explained](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/SHOP_WORDS.html) — simple definitions of shop terms used on this site
 - 🔗 [Helpful Links](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/HELPFUL_LINKS.html) — free laser cutting, nesting, and safety resources from other sources, with credit to each one
+- 🧮 [Sheet Calculator](https://masstat2.github.io/cnc-laser-programmer-portfolio/sheet-calculator/) — type in a sheet size and a part size to see how many rectangular parts fit on the sheet
+- 🛠️ [Projects](https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/) — photos of parts I have programmed and cut
 - 📄 [Resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/resume/Jason_Vines_Resume.pdf) — a public copy of my resume
 
 <p align="center">
@@ -536,6 +538,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 
 - **Email:** [masstat.jv@gmail.com](mailto:masstat.jv@gmail.com)
 - **LinkedIn:** [linkedin.com/in/jason-vines-cnc](https://www.linkedin.com/in/jason-vines-cnc/)
+- **Save my contact:** [jason-vines.vcf](https://masstat2.github.io/cnc-laser-programmer-portfolio/assets/jason-vines.vcf)
 - **Location:** Fairview, Georgia
 
 <p align="right"><a href="#top">↑ Back to top</a></p>
