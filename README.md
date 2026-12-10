@@ -453,6 +453,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 - 📋 [G-Code & M-Code Quick Reference](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/GCODE_CHEAT_SHEET.html) — a general list of common G and M codes, put together from NIST and LinuxCNC sources (codes vary by machine, so check the manual)
 - 🧱 [Materials I Cut](https://masstat2.github.io/cnc-laser-programmer-portfolio/materials/) — the metals and thicknesses shown on this site, with links to the photos
 - 📖 [Shop Words Explained](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/SHOP_WORDS.html) — simple definitions of shop terms used on this site
+- 🔗 [Helpful Links](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/HELPFUL_LINKS.html) — free laser cutting, nesting, and safety resources from other sources, with credit to each one
 - 📄 [Resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/resume/Jason_Vines_Resume.pdf) — a public copy of my resume
 
 <p align="center">
