@@ -94,6 +94,14 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="40%">
+      </a>
+      <br><sub><em>A customer print I work from: a curved sheet metal guard with metric dimensions.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="center">
+      <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="40%">
       </a>
       <br><sub><em>Checking parts with an SPI digital caliper and a tape measure.</em></sub>
@@ -435,8 +443,10 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 <table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs"><b>The drawing</b></a>
-      <br><sub><em>A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></sub>
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="90%">
+      </a>
+      <br><sub><em><b>The drawing.</b> A laser job starts from the drawing of the part. The nest is lined up with the print or the forming plan.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
