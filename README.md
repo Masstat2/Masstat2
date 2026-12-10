@@ -88,6 +88,10 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   </tr>
 </table>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Masstat2/Masstat2/main/assets/slideshow-parts.svg" alt="Slideshow of parts I have programmed and cut" width="60%">
+</p>
+
 **🆕 Newest work**
 
 <table>
