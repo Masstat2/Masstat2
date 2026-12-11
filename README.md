@@ -16,7 +16,7 @@
 
 <p align="center">
   <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Materials" title="Stainless steel, aluminum, HRPO, and galvanized steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized-d2b48c?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Materials" title="Stainless steel, aluminum, HRPO, galvanized, and cold rolled steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized_%7C_Cold_rolled-d2b48c?style=for-the-badge&labelColor=1c1f24">
   <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
 </p>
 
