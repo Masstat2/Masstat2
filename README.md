@@ -174,7 +174,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="80%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="58%">
       </a>
       <br><sub><em>Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners.</em></sub>
     </td>
@@ -188,7 +188,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="80%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="68%">
       </a>
       <br><sub><em>A sheet of 1/8 inch 304 stainless steel washers, still in the sheet.</em></sub>
     </td>
@@ -196,7 +196,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="72%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-part-14ga-dec2.jpg" alt="Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table." width="60%">
       </a>
       <br><sub><em>Laser-cut 14 gauge galvanized part with two large round cutouts, on the laser shuttle table.</em></sub>
     </td>
@@ -238,7 +238,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="70%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="59%">
       </a>
       <br><sub><em>Finished laser-cut 11 gauge HRPO slotted panel</em></sub>
     </td>
@@ -490,13 +490,13 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="60%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="90%">
       </a>
       <br><sub><em>Ready to ship. Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="60%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="90%">
       </a>
       <br><sub><em><b>Finished part.</b> Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></sub>
     </td>
