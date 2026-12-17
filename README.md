@@ -21,9 +21,9 @@
 </p>
 
 <p align="center">
-  <a href="#about-me">About me</a> &nbsp;·&nbsp;
-  <a href="#portfolio">Portfolio</a> &nbsp;·&nbsp;
-  <a href="#contact">Contact</a>
+  <a href="#about-me">👤 About me</a> &nbsp;·&nbsp;
+  <a href="#portfolio">🛠️ Portfolio</a> &nbsp;·&nbsp;
+  <a href="#contact">📬 Contact</a>
 </p>
 
 <p align="center">
@@ -31,7 +31,7 @@
 </p>
 
 <a id="about-me"></a>
-## About me
+## 👤 About me
 
 I do CNC laser programming at [Metalworking Solutions](https://www.metalworkingsolutions.com/) in the Chattanooga, Tennessee area, and I run the lasers too — including machines with full automation.
 
@@ -42,7 +42,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 </p>
 
 <a id="portfolio"></a>
-## Portfolio
+## 🛠️ Portfolio
 
 🌐 **[Portfolio website](https://masstat2.github.io/cnc-laser-programmer-portfolio/)** — photos, work history, skills, and the equipment I run.
 
@@ -488,19 +488,15 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
     </td>
   </tr>
   <tr>
-    <td colspan="4" width="100%" valign="top" align="center">
+    <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="30%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="60%">
       </a>
       <br><sub><em>Ready to ship. Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></sub>
     </td>
-  </tr>
-</table>
-<table>
-  <tr>
-    <td colspan="4" width="100%" valign="top" align="center">
+    <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="30%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="60%">
       </a>
       <br><sub><em><b>Finished part.</b> Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></sub>
     </td>
@@ -542,7 +538,7 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 </p>
 
 <a id="contact"></a>
-## Contact
+## 📬 Contact
 
 - **Email:** [masstat.jv@gmail.com](mailto:masstat.jv@gmail.com)
 - **LinkedIn:** [linkedin.com/in/jason-vines-cnc](https://www.linkedin.com/in/jason-vines-cnc/)
