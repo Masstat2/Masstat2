@@ -212,13 +212,13 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
     </td>
   </tr>
   <tr>
-    <td width="25%" valign="top" align="center">
+    <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="80%">
       </a>
       <br><sub><em>Operator console on the Amada FO 4020NT.</em></sub>
     </td>
-    <td width="25%" valign="top" align="center">
+    <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="86%">
       </a>
