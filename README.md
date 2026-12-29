@@ -102,6 +102,8 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
       </a>
       <br><sub><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></sub>
     </td>
+  </tr>
+  <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop." width="100%">
@@ -186,6 +188,8 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
       </a>
       <br><sub><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></sub>
     </td>
+  </tr>
+  <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="90%">
@@ -256,6 +260,8 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
       </a>
       <br><sub><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></sub>
     </td>
+  </tr>
+  <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/nest-control-screen.jpg" alt="The laser&#x27;s control screen showing the cutting program next to the nest layout, with the program name blurred" width="100%">
