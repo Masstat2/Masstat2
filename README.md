@@ -33,9 +33,9 @@
 <a id="about-me"></a>
 ## 👤 About me
 
-I do CNC laser programming at [Metalworking Solutions](https://www.metalworkingsolutions.com/) in the Chattanooga, Tennessee area, and I run the lasers too — including machines with full automation.
+I am a **CNC Laser Programmer & Operator** at [Metalworking Solutions](https://www.metalworkingsolutions.com/) in the Chattanooga, Tennessee area, where I handle CNC laser programming and operate automated Amada laser cutting systems.
 
-I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled) steel, **galvanized** steel, and **cold rolled** steel, usually from **22 gauge sheet up to 10 gauge**, and plate from **1/8 inch to 1 1/4 inch**. The Amada lasers I run include **3015** and **4020** beds, **4kW**, **6kW** and **15kW**, and **F1**.
+My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (hot-rolled, pickled and oiled) steel, **galvanized steel**, and **cold-rolled steel** — usually **22 gauge sheet up to 10 gauge**, plus plate from **1/8 inch to 1 1/4 inch** — held within a **.003-inch shop tolerance**. Equipment experience spans Amada **3015** and **4020** beds (**4kW**, **6kW**, and **15kW**), **F1**, and full load/unload automation.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/divider-kerf.svg" alt="" width="100%">
@@ -44,9 +44,9 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
 <a id="portfolio"></a>
 ## 🛠️ Portfolio
 
-🌐 **[Portfolio website](https://masstat2.github.io/cnc-laser-programmer-portfolio/)** — photos, work history, skills, and the equipment I run.
+🌐 **[Portfolio Website](https://masstat2.github.io/cnc-laser-programmer-portfolio/)** — Full project showcase, equipment overview, interactive tools, and printable resume.
 
-📌 **[GitHub repo](https://github.com/Masstat2/cnc-laser-programmer-portfolio)** — the source for that site.
+📌 **[Portfolio Repository](https://github.com/Masstat2/cnc-laser-programmer-portfolio)** — Source code and documentation powering the live site.
 
 <p align="center">
   <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/gallery/"><img alt="Photo Gallery" title="Photo Gallery on my website" src="https://img.shields.io/badge/Photo_Gallery-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
@@ -62,28 +62,14 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <img src="assets/laser-job-flow.png" alt="How a laser job runs: Drawing, then Nest, then Cut, then Skeleton, then Tower, then Check, then Ready to ship" width="100%">
 </p>
 
-<p align="center">
-  <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-    <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="40%">
-  </a>
-  <br><sub><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></sub>
-</p>
-
 <table>
   <tr>
-    <td width="50%" valign="top" align="center">
+    <td colspan="2" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#equipment-i-run" title="See the equipment I run on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)" width="100%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/machine-3015-4k.jpg" alt="Amada FOL 3015 AJ 4kW laser cutting system with automated tower" width="100%">
       </a>
       <br>
-      <em>Amada FOL 3015 AJ 4kW laser with automation (photo I took at work)</em>
-    </td>
-    <td width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#equipment-i-run" title="See the equipment I run on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="57%">
-      </a>
-      <br>
-      <em>Amada AS LUL 3015 tower automation (photo I took at work)</em>
+      <em>Amada FOL 3015 AJ 4kW laser cutting system with automated tower</em>
     </td>
   </tr>
 </table>
@@ -98,32 +84,10 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/drawing-hinge-guard-dec9.jpg" alt="A customer print I work from: a curved sheet metal guard with metric dimensions." width="97%">
-      </a>
-      <br><sub><em>A customer print I work from: a curved sheet metal guard with metric dimensions.</em></sub>
-    </td>
-    <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/caliper-and-tape-check-dec9.jpg" alt="Checking parts with an SPI digital caliper and a tape measure." width="100%">
-      </a>
-      <br><sub><em>Checking parts with an SPI digital caliper and a tape measure.</em></sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/parts-wrapped-on-pallet-ready-to-ship-dec3.jpg" alt="Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship." width="100%">
-      </a>
-      <br><sub><em>Finished sheet metal parts, wrapped and stacked on a pallet, ready to ship.</em></sub>
-    </td>
-    <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="89%">
       </a>
       <br><sub><em>The Metalworking Solutions sign on the front of the shop where I work.</em></sub>
     </td>
-  </tr>
-  <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="70%">
@@ -138,8 +102,6 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
       </a>
       <br><sub><em>Side view of the same 3/4 inch HRPO part, showing the laser-cut edge.</em></sub>
     </td>
-  </tr>
-  <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-lcg-3015aj-6kw-panorama-dec2.jpg" alt="Amada LCG 3015 AJ 6kW laser cutting machine with its tower, in the shop." width="100%">
@@ -224,22 +186,20 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
       </a>
       <br><sub><em>Close-up of the small laser-etched marking on the 14 gauge galvanized plate.</em></sub>
     </td>
-  </tr>
-  <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel-on-sheet.jpg" alt="The HRPO part still in the sheet on the laser, before the slot knockouts are removed" width="90%">
       </a>
       <br><sub><em>The HRPO part still in the sheet on the laser, before the slot knockouts are removed</em></sub>
     </td>
+  </tr>
+  <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/slotted-panel/" title="See the Slotted Panel in 11 Gauge HRPO write-up on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slotted-panel.jpg" alt="Finished laser-cut 11 gauge HRPO slotted panel" width="59%">
       </a>
       <br><sub><em>Finished laser-cut 11 gauge HRPO slotted panel</em></sub>
     </td>
-  </tr>
-  <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/christmas-ornament/" title="See the Christmas Ornament with Company Logo write-up on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="28%">
@@ -248,12 +208,6 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
     </td>
   </tr>
   <tr>
-    <td width="25%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-4020-laser-head.jpg" alt="Red Amada LASMAC cutting head on the FO 4020NT, cutting a sheet of metal with sparks under the nozzle" width="85%">
-      </a>
-      <br><sub><em>Amada LASMAC cutting head on the FO 4020NT, at work.</em></sub>
-    </td>
     <td width="25%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-4020-operator-console.jpg" alt="Amada operator console on the FO 4020NT, with its touch screen, control buttons, and keyboard" width="80%">
@@ -265,12 +219,6 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-4020-output-side.jpg" alt="Output side of the Amada FO 4020NT, with a fresh sheet of metal on the shuttle table" width="86%">
       </a>
       <br><sub><em>Output side of the Amada FO 4020NT, with a fresh sheet on the shuttle table.</em></sub>
-    </td>
-    <td width="25%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="100%">
-      </a>
-      <br><sub><em>Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></sub>
     </td>
   </tr>
   <tr>
@@ -307,14 +255,6 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/amada-as-lul-3015-table-clearing.jpg" alt="Amada AS LUL 3015 load/unload tower in the shop, waiting for the table to be cleared" width="28%">
       </a>
       <br><sub><em>Amada AS LUL 3015 load/unload tower waiting for table clearing.</em></sub>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/nest-printout.jpg" alt="Printed nest layout showing parts laid out on a 42.5 x 120 inch sheet, with job and customer details blurred" width="91%">
-      </a>
-      <br><sub><em>A nest printout: parts laid out on a 42.5 x 120 inch sheet to save metal.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
@@ -472,9 +412,9 @@ I cut **stainless steel**, **aluminum**, **HRPO** (hot rolled pickled and oiled)
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 tower automation (photo I took at work)" width="90%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/tower-as-lul.jpg" alt="Amada AS LUL 3015 automated load/unload tower" width="90%">
       </a>
-      <br><sub><em>The tower. Amada AS LUL 3015 tower automation (photo I took at work)</em></sub>
+      <br><sub><em>The tower. Amada AS LUL 3015 automated load/unload tower</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/" title="How a Laser Job Runs">
