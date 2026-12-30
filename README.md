@@ -9,7 +9,7 @@
 
 <p align="center">
   <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/"><img alt="Visit my portfolio website" title="Visit my portfolio website" src="https://img.shields.io/badge/Visit_my_portfolio_website-E60012?style=for-the-badge&labelColor=1c1f24"></a>
-  <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/resume/Jason_Vines_Resume.pdf"><img alt="Download Resume" title="Download Resume" src="https://img.shields.io/badge/Download_Resume-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
+  <a href="https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf"><img alt="Download Resume" title="Download Resume" src="https://img.shields.io/badge/Download_Resume-ff8a00?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="https://www.linkedin.com/in/jason-vines-cnc/"><img alt="LinkedIn" title="Jason Vines on LinkedIn" src="https://img.shields.io/badge/LinkedIn-jason--vines--cnc-8a9ba8?style=for-the-badge&labelColor=1c1f24"></a>
   <a href="mailto:masstat.jv@gmail.com"><img alt="Email masstat.jv@gmail.com" title="Email masstat.jv@gmail.com" src="https://img.shields.io/badge/Email-masstat.jv%40gmail.com-8a9ba8?style=for-the-badge&labelColor=1c1f24"></a>
 </p>
@@ -206,11 +206,25 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
     </td>
   </tr>
   <tr>
+    <td colspan="4" width="100%" valign="top" align="left">
+<small><strong>The job:</strong> 11 gauge HRPO steel, programmed and cut on the Amada FOL 3015 AJ 4kW.</small><br>
+<small><strong>How I programmed it:</strong> Laser-engraved part marking first, then a .001" micro-tab in each slot to stop knockout tip-up.</small><br>
+<small><strong>The result:</strong> I removed the knockouts cleanly with an air hammer, and every slot was held within the .003" shop tolerance.</small>
+    </td>
+  </tr>
+  <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/christmas-ornament/" title="See the Christmas Ornament with Company Logo write-up on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/into-the-storm-ornament.jpg" alt="Laser-cut stainless Christmas ornament with a bison and the words INTO THE STORM" width="28%">
       </a>
       <br><sub><em>Christmas Ornament with Company Logo</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="left">
+<small><strong>The job:</strong> 3/16" stainless steel, programmed and cut on the Amada FOL 3015 AJ 4kW.</small><br>
+<small><strong>How I programmed it:</strong> Engraving passes on the "INTO THE STORM" lettering first to keep heat down, then the final cut.</small><br>
+<small><strong>The result:</strong> Processed through a Costa finishing machine for a uniform textured surface.</small>
     </td>
   </tr>
   <tr>
@@ -443,6 +457,13 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/slider-door-latch-12ga.jpg" alt="Laser-cut slider door latch part made from 12 gauge steel, cut on the Amada FO 4020NT" width="87%">
       </a>
       <br><sub><em><b>Finished part.</b> Slider door latch cut from 12 gauge steel on the Amada FO 4020NT.</em></sub>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="4" width="100%" valign="top" align="left">
+<small><strong>The job:</strong> Slider door latch made from 12 gauge HRPO steel.</small><br>
+<small><strong>How I programmed it:</strong> I programmed and cut this latch on the Amada FO 4020NT.</small><br>
+<small><strong>The result:</strong> The finished latch was held within the .003" shop tolerance.</small>
     </td>
   </tr>
 </table>
