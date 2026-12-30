@@ -129,13 +129,13 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
 <table>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/gallery/#parts" title="See more in the Parts section of the Gallery on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4 inch cold rolled steel plates with slots and chamfered corners." width="80%">
       </a>
       <br><sub><em>1/4 inch cold rolled steel plates with slots and chamfered corners.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/gallery/#parts" title="See more in the Parts section of the Gallery on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-b.jpg" alt="Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners." width="58%">
       </a>
       <br><sub><em>Another view of the 1/4 inch cold rolled steel plates with slots and chamfered corners.</em></sub>
@@ -143,13 +143,13 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
   </tr>
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/gallery/#parts" title="See more in the Parts section of the Gallery on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="A 1/8 inch 304 stainless steel washer." width="80%">
       </a>
       <br><sub><em>A 1/8 inch 304 stainless steel washer.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/gallery/#parts" title="See more in the Parts section of the Gallery on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-sheet-eighth-inch-dec2.jpg" alt="A sheet of 1/8 inch 304 stainless steel washers, still in the sheet." width="68%">
       </a>
       <br><sub><em>A sheet of 1/8 inch 304 stainless steel washers, still in the sheet.</em></sub>
@@ -178,9 +178,9 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet." width="98%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="14 gauge galvanized plate with two rows of holes and corner chamfers." width="98%">
       </a>
-      <br><sub><em>14 gauge galvanized plate with two rows of holes and corner chamfers, on a pallet.</em></sub>
+      <br><sub><em>14 gauge galvanized plate with two rows of holes and corner chamfers.</em></sub>
     </td>
   </tr>
   <tr>
