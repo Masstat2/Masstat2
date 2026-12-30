@@ -144,9 +144,9 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="A 1/8 inch 304 stainless steel washer on a roller table." width="80%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/stainless-304-washer-eighth-inch-dec2.jpg" alt="A 1/8 inch 304 stainless steel washer." width="80%">
       </a>
-      <br><sub><em>A 1/8 inch 304 stainless steel washer on a roller table.</em></sub>
+      <br><sub><em>A 1/8 inch 304 stainless steel washer.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
