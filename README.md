@@ -130,9 +130,9 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
   <tr>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box." width="80%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/cold-rolled-slotted-plates-quarter-inch-dec2-a.jpg" alt="1/4 inch cold rolled steel plates with slots and chamfered corners." width="80%">
       </a>
-      <br><sub><em>1/4 inch cold rolled steel plates with slots and chamfered corners, standing in a box.</em></sub>
+      <br><sub><em>1/4 inch cold rolled steel plates with slots and chamfered corners.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
