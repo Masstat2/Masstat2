@@ -82,12 +82,14 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
 
 <table>
   <tr>
-    <td colspan="2" width="50%" valign="top" align="center">
+    <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
-        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="89%">
+        <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/mws-shop-sign-front-dec3.jpg" alt="The Metalworking Solutions sign on the front of the shop where I work." width="36%">
       </a>
       <br><sub><em>The Metalworking Solutions sign on the front of the shop where I work.</em></sub>
     </td>
+  </tr>
+  <tr>
     <td colspan="4" width="100%" valign="top" align="center">
       <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/hrpo-bar-three-quarter-inch-top-dec2.jpg" alt="A 3/4 inch HRPO steel part with chamfered corners and a round hole, cut on the laser." width="70%">
