@@ -177,7 +177,7 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
       <br><sub><em>Close-up of knockouts in 14 gauge galvanized, left attached with small tabs (micro-joints) at the customer&#x27;s request.</em></sub>
     </td>
     <td colspan="2" width="50%" valign="top" align="center">
-      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/#project-showcase" title="See more in the Project Showcase on my portfolio">
+      <a href="https://masstat2.github.io/cnc-laser-programmer-portfolio/gallery/#parts" title="See more in the Parts section of the Gallery on my portfolio">
         <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/projects/images/galvanized-plate-holes-14ga-dec2.jpg" alt="14 gauge galvanized plate with two rows of holes and corner chamfers." width="98%">
       </a>
       <br><sub><em>14 gauge galvanized plate with two rows of holes and corner chamfers.</em></sub>
