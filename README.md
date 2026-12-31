@@ -484,7 +484,7 @@ My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (
 - 🔗 [Helpful Links](https://masstat2.github.io/cnc-laser-programmer-portfolio/resources/HELPFUL_LINKS.html) — free laser cutting, nesting, and safety resources from other sources, with credit to each one
 - 🧮 [Sheet Calculator](https://masstat2.github.io/cnc-laser-programmer-portfolio/sheet-calculator/) — type in a sheet size and a part size to see how many rectangular parts fit on the sheet
 - 🛠️ [Projects](https://masstat2.github.io/cnc-laser-programmer-portfolio/projects/) — photos of parts I have programmed and cut
-- 📄 [Resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/blob/main/resume/Jason_Vines_Resume.pdf) — a public copy of my resume
+- 📄 [Resume (PDF)](https://github.com/Masstat2/cnc-laser-programmer-portfolio/releases/latest/download/Jason_Vines_Resume.pdf) — a public copy of my resume
 - 🎯 [How Small Is .003 Inch?](https://masstat2.github.io/cnc-laser-programmer-portfolio/#tolerance-ruler) — a real-size ruler on my home page that shows how tiny three thousandths of an inch really is
 - 📐 [Gauge Thickness Side View](https://masstat2.github.io/cnc-laser-programmer-portfolio/materials/#gauge-side-view) — on Materials I Cut, see sheets from 22 gauge up to 10 gauge side by side
 - 🔥 [Cut It Yourself](https://masstat2.github.io/cnc-laser-programmer-portfolio/how-it-works/#cut-it-yourself) — on How a Laser Job Runs, scroll down and watch a laser cut a sample bracket
