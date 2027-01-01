@@ -15,9 +15,10 @@
 </p>
 
 <p align="center">
-  <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-e8edf2?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Materials" title="Stainless steel, aluminum, HRPO, galvanized, and cold rolled steel" src="https://img.shields.io/badge/Materials-Stainless_%7C_Aluminum_%7C_HRPO_%7C_Galvanized_%7C_Cold_rolled-d2b48c?style=for-the-badge&labelColor=1c1f24">
-  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Works_within_a_shop_tolerance_of_.003_inch-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Programs in PEP" title="Programs in PEP (PEP Technology nesting software)" src="https://img.shields.io/badge/Programs_in-PEP-ff8a00?style=for-the-badge&labelColor=1c1f24">
+  <img alt="30 to 70 full sheets per 10-hour shift" title="30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift" src="https://img.shields.io/badge/Output-30%E2%80%9370_full_sheets_%2F_10--hr_shift-e8edf2?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Works within a shop tolerance of .003 inch" title="Works within a shop tolerance of .003 inch" src="https://img.shields.io/badge/Tolerance-.003%22_Shop_Tolerance-c5d0d8?style=for-the-badge&labelColor=1c1f24">
+  <img alt="Amada Lasers" title="Amada 3015, FO 4020NT and F1" src="https://img.shields.io/badge/Amada-3015_%7C_FO_4020NT_%7C_F1-d2b48c?style=for-the-badge&labelColor=1c1f24">
 </p>
 
 <p align="center">
@@ -33,9 +34,16 @@
 <a id="about-me"></a>
 ## 👤 About me
 
-I am a **CNC Laser Programmer & Operator** at [Metalworking Solutions](https://www.metalworkingsolutions.com/) in the Chattanooga, Tennessee area, where I handle CNC laser programming and operate automated Amada laser cutting systems.
+I am a **CNC Laser Programmer & Operator** at [Metalworking Solutions](https://www.metalworkingsolutions.com/) in the Chattanooga, Tennessee area, where I handle CNC laser programming in **PEP** and operate automated Amada laser cutting systems on 2nd shift — running **30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift**. *(Calipers don't lie, and neither does a .003-inch tolerance.)*
 
-My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (hot-rolled, pickled and oiled) steel, **galvanized steel**, and **cold-rolled steel** — usually **22 gauge sheet up to 10 gauge**, plus plate from **1/8 inch to 1 1/4 inch** — held within a **.003-inch shop tolerance**. Equipment experience spans Amada **3015** and **4020** beds (**4kW**, **6kW**, and **15kW**), **F1**, and full load/unload automation.
+My production work covers **304 stainless steel**, **5052 aluminum**, **HRPO** (hot-rolled, pickled and oiled) steel, **galvanized steel**, and **cold-rolled steel** — usually **22 gauge sheet up to 10 gauge**, plus plate from **1/8 inch to 1 1/4 inch** — held within a **.003-inch shop tolerance**. Equipment experience spans Amada **3015** and **4020** beds (**4kW**, **6kW**, and **15kW**), **F1**, and full load/unload automation (AS LUL 3015 and AMS 4020 CL), building on earlier CAD/CAM programming in **Vectric Aspire** at Victory Sign Industries.
+
+### What Sets My Work Apart
+
+- **High-Output Automated Production:** Runs **30 to 70 full sheets (60 × 120 in. or 72 × 120 in.) per 10-hour shift** on 2nd shift across automated Amada 3015 and 4020 systems with AS LUL 3015 and AMS 4020 CL load/unload towers.
+- **PEP Nesting & .003" Precision:** Programs production nests in **PEP** at Metalworking Solutions (and previously **Vectric Aspire** CAD/CAM at Victory Sign Industries), holding parts within a **.003-inch shop tolerance**.
+- **Thin Sheet to Heavy Plate:** Cuts **304 stainless steel, 5052 aluminum, HRPO, galvanized, and cold-rolled steel** — usually 22 gauge sheet up to 10 gauge, plus plate from 1/8 inch to 1 1/4 inch.
+- **Shop-Floor Discipline & Operator Training:** 3+ years of CNC manufacturing experience, training new operators on machine operation and shop standards alongside disciplined setup and inspection.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Masstat2/cnc-laser-programmer-portfolio/main/assets/divider-kerf.svg" alt="" width="100%">
